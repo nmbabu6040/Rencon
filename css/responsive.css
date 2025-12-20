@@ -1,18 +1,17 @@
 /* X-Small devices (portrait phones, less than 320px)  */
 @media (max-width: 320px) {
-  .aboutbtn,
-  .explorebtn {
-    padding: 4px 10px;
-    width: 40%;
-    border-radius: 40px;
-    margin-right: 4px;
-    text-align: center;
+  .leftbtnpart {
+    display: none !important;
+  }
+
+  .side_sicon {
+    display: none;
   }
 
   .logo a img {
     width: 120px;
-    margin-top: 20px;
-    margin-right: 40px;
+    margin-top: 0px;
+    margin-right: 0px;
   }
 
   .tolbtn {
@@ -20,27 +19,244 @@
   }
 
   .rightbtnpart {
-    margin-top: 20px;
+    margin-top: 0px;
+    justify-content: center !important;
+    align-items: center !important;
   }
   .menubtn {
-    padding-right: 85px;
+    padding-right: 5px;
   }
 
   .slide button {
     display: none;
   }
+
+  .cont-btn {
+    display: none;
+  }
+
+  .project-sec {
+    padding: 40px 0;
+  }
+  .project-head-btn,
+  .project-headline {
+    padding: 10px !important;
+  }
+
+  .project-headline h3 {
+    font-size: 40px;
+  }
+  .owl-nav .owl-next .rightArrow,
+  .owl-nav .owl-prev .leftArrow {
+    top: -60px;
+  }
+  .bookingPart,
+  .projectDetails {
+    padding: 40px 0px;
+  }
+
+  .projectDetails-head p {
+    line-height: 24px;
+    text-align: justify !important;
+    padding: 0 0%;
+    margin-bottom: 30px;
+  }
+
+  .whyPart {
+    padding: 50px 0;
+  }
+
+  .why-item i {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  .booking-head {
+    padding: 10px !important;
+  }
+
+  .booking-head h3 {
+    font-size: 40px;
+    margin-bottom: 30px;
+  }
+  .videoPart {
+    padding: 50px 0px;
+  }
+  .video-part {
+    padding: 90px 0px;
+  }
+
+  .requestForm {
+    padding: 50px 0px;
+  }
+
+  .requestFormHead {
+    padding: 10px !important;
+  }
+
+  .requestFormHead h3 {
+    font-size: 40px !important;
+    margin-bottom: 30px;
+  }
+
+  .requestFormHead form {
+    padding: 0px 0%;
+  }
+  .footer-details .footer-menu ul {
+    display: flex;
+    flex-direction: column;
+  }
+  .footer-details .footer-menu ul li .ft-menu {
+    font-size: 14px;
+    margin: 5px;
+  }
 }
 
 /* X-Small devices (portrait phones, less than 576px) */
-@media (min-width: 320px) and (max-width: 575.98px) {
+@media (min-width: 320.1px) and (max-width: 576px) {
+  .leftbtnpart {
+    display: none !important;
+  }
+
+  .side_sicon {
+    display: none;
+  }
+
+  /* .logo a img {
+    width: 120px;
+    margin-top: 0px;
+    margin-right: 0px;
+  } */
+
+  .tolbtn {
+    display: none;
+  }
+
+  .rightbtnpart {
+    margin-top: 0px;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+  .menubtn {
+    padding-right: 5px;
+  }
+
+  .slide button {
+    display: none;
+  }
+
+  .cont-btn {
+    display: none;
+  }
+
+  .project-sec {
+    padding: 40px 0;
+  }
+  .project-head-btn,
+  .project-headline {
+    padding: 10px !important;
+  }
+
+  .project-headline h3 {
+    font-size: 40px;
+  }
+  .owl-nav .owl-next .rightArrow,
+  .owl-nav .owl-prev .leftArrow {
+    top: -60px;
+  }
+  .bookingPart,
+  .projectDetails {
+    padding: 40px 0px;
+  }
+
+  .projectDetails-head p {
+    line-height: 24px;
+    text-align: justify !important;
+    padding: 0 0%;
+    margin-bottom: 30px;
+  }
+
+  .whyPart {
+    padding: 50px 0;
+  }
+
+  .why-item i {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  .booking-head {
+    padding: 10px !important;
+  }
+
+  .booking-head h3 {
+    font-size: 40px;
+    margin-bottom: 30px;
+  }
+  .videoPart {
+    padding: 50px 0px;
+  }
+  .video-part {
+    padding: 90px 0px;
+  }
+
+  .requestForm {
+    padding: 50px 0px;
+  }
+
+  .requestFormHead {
+    padding: 10px !important;
+  }
+
+  .requestFormHead h3 {
+    font-size: 40px !important;
+    margin-bottom: 30px;
+  }
+
+  .requestFormHead form {
+    padding: 0px 0%;
+  }
+  .footer-details .footer-menu ul {
+    display: flex;
+    flex-direction: column;
+  }
+  .footer-details .footer-menu ul li .ft-menu {
+    font-size: 14px;
+    margin: 5px;
+  }
 }
 
 /* Small devices (landscape phones, less than 768px) */
-@media (min-width: 576px) and (max-width: 767.98px) {
+@media (min-width: 576.1px) and (max-width: 768px) {
+  .aboutbtn,
+  .explorebtn {
+    padding: 7px 15px;
+    font-size: 10px;
+    margin-right: 10px;
+  }
+
+  .carousel-caption {
+    bottom: 35px;
+  }
+
+  .requestFormHead form {
+    padding: 0 0%;
+  }
+
+  .side_sicon {
+    display: none;
+  }
+
+  .cont-btn {
+    display: none;
+  }
 }
 
 /* Medium devices (tablets, less than 992px) */
-@media (min-width: 768px) and (max-width: 991.98px) {
+@media (min-width: 768.1px) and (max-width: 992px) {
+  .carousel-caption {
+    bottom: 35px;
+  }
 }
 
 /* Large devices (desktops, less than 1200px) */
